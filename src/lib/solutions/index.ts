@@ -17,9 +17,9 @@ export const solutions: Solution[] = [legalIntake, medSpa];
 // Homepage section (#solutions): one heading over the two columns.
 export const solutionsTeaser = {
   eyebrow: "// SOLUTIONS",
-  heading: "SYSTEMS WE HAVE ALREADY BUILT END TO END",
+  heading: "CUSTOM SYSTEMS FOR YOUR WORKFLOW",
   intro:
-    "Two verticals, one idea. Narrow agents do the gathering; the decision stays with the people licensed to make it.",
+    "We build around the needs of each business, with people in control of important decisions.",
   cta: "SHOW US YOUR WORKFLOW",
 };
 

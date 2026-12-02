@@ -26,7 +26,7 @@ export const site = {
   sub: "KodoAI builds custom AI agents, internal software and governed automations that connect your tools, move work forward and keep people in control of high-stakes decisions.",
   email: "soban@kodoai.xyz",
   location: ["Working worldwide."],
-  cta: { label: "GET A WORKFLOW AUDIT", href: "#footer" },
+  cta: { label: "DISCUSS YOUR WORKFLOW", href: "#footer" },
 };
 
 export const nav: NavLink[] = [
@@ -249,7 +249,7 @@ export const finalCta = {
   eyebrow: "// READY WHEN YOU ARE",
   lead: "FIND THE WORKFLOW COSTING YOU THE MOST.",
   accent: "THEN DECIDE IF IT'S WORTH FIXING.",
-  ctaLabel: "GET A WORKFLOW AUDIT",
+  ctaLabel: "DISCUSS YOUR WORKFLOW",
 };
 
 // Cal.com booking (element-click popup). The CTA opens this event in a modal.
@@ -278,7 +278,7 @@ export const footer = {
   ] as NavLink[],
   socialsHeading: "SOCIALS",
   ctaEyebrow: "// START A PROJECT",
-  ctaLabel: "GET A WORKFLOW AUDIT",
+  ctaLabel: "DISCUSS YOUR WORKFLOW",
   copyright: "© 2026 KODOAI. ALL RIGHTS RESERVED.",
   tagline: "// KODOAI: CUSTOM AI AUTOMATION AND ORCHESTRATION SYSTEMS",
   backToTop: "BACK TO TOP",

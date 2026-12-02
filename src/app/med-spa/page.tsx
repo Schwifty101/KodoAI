@@ -31,10 +31,10 @@ const jsonLd = {
       "@type": "Service",
       "@id": `${PAGE_URL}#service`,
       name: "Med Spa Intake and Booking Orchestration",
-      serviceType: "Med spa intake, screening preparation and booking automation",
+      serviceType: "Custom AI systems for med spa workflows",
       url: PAGE_URL,
       description:
-        "Custom intake and booking orchestration for multi-provider med spas. One patient inquiry record across phone, form, chat and social, screening answers routed to a licensed reviewer, deterministic booking rules per location, and confirmation that fires only after recorded approval.",
+        "Custom AI systems for med spa inquiry, booking and follow-up workflows, tailored to the practice and its existing tools.",
       provider: { "@type": "Organization", name: "kodoAI", url: SITE_URL, email: "soban@kodoai.xyz" },
       areaServed: [
         { "@type": "Country", name: "United States" },
