@@ -549,7 +549,7 @@ export const caseStudies: CaseStudy[] = [
         { value: "0", label: "Manual Onboarding", sublabel: "Accounts self-provision on payment" },
         { value: "20+", label: "Tables Automated", sublabel: "One secure Postgres schema" },
         { value: "100%", label: "Actions Logged", sublabel: "Automatic audit trail" },
-        { value: "12 Wks", label: "To Full Platform", sublabel: "Intake, billing, cases, complaints" },
+        { value: "8 Wks", label: "Build Time", sublabel: "Intake, billing, cases, complaints" },
       ],
       checklist: [
         "Staff stopped keying in new clients: intake, payment, and account creation now run as one automated pipeline",
