@@ -7,12 +7,11 @@
 
 import type { NavLink } from "@/lib/content";
 import type { Solution } from "@/lib/solutions/types";
-import { legalIntake } from "@/lib/solutions/legalIntake";
 import { medSpa } from "@/lib/solutions/medSpa";
 
 export type { Solution } from "@/lib/solutions/types";
 
-export const solutions: Solution[] = [legalIntake, medSpa];
+export const solutions: Solution[] = [medSpa];
 
 // Homepage section (#solutions): one heading over the two columns.
 export const solutionsTeaser = {
