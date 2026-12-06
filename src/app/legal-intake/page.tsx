@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import SolutionView from "@/components/solutions/SolutionView";
@@ -71,6 +72,8 @@ const jsonLd = {
 };
 
 export default function LegalIntakePage() {
+  // Archived: keep the page implementation for a future relaunch.
+  notFound();
   return (
     <>
       <Header links={NAV} logoHref="/" />
