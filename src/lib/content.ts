@@ -45,7 +45,7 @@ export const socials: Social[] = [
 
 export const hero = {
   headline: "CUSTOM AI AGENTS & OPERATIONAL SOFTWARE\n",
-  sub: "We engineer autonomous intake, conflict-ready prep, multi-channel scheduling, and billing orchestration with human-in-the-loop governance.",
+  sub: "We build custom AI systems for intake, scheduling, follow-up and billing, with a person in control of the decisions that matter.",
 };
 
 // -- 02 Quotation --------------------------------------------------------------
@@ -238,7 +238,7 @@ export const faq: QA[] = [
   },
   {
     q: "Do you work only with law firms?",
-    a: "No. KodoAI builds automation and orchestration systems across industries. Legal AI infrastructure is a specialized capability within the broader practice, shaped by our experience building legal operations software, AI receptionists, and approval-gated systems.",
+    a: "No. KodoAI builds custom systems for different kinds of businesses, including med spas, shaped around each team's workflow. Our experience includes intake and inquiry systems, AI receptionists and approval-gated workflows.",
   },
 ];
 
