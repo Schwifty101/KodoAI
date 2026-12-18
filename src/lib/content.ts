@@ -32,6 +32,7 @@ export const site = {
 export const nav: NavLink[] = [
   { label: "ABOUT", href: "#quotation" },
   { label: "PROCESS", href: "#process" },
+  { label: "LEGAL", href: "/legal-intake" },
   { label: "MED SPA", href: "/med-spa" },
   { label: "SERVICES", href: "#services" },
   { label: "FAQS", href: "#faq" },
@@ -264,6 +265,7 @@ export const footer = {
   nav: [
     { label: "ABOUT", href: "#quotation" },
     { label: "PROCESS", href: "#process" },
+    { label: "LEGAL", href: "/legal-intake" },
     { label: "MED SPA", href: "/med-spa" },
     { label: "SERVICES", href: "#services" },
     { label: "FAQS", href: "#faq" },
