@@ -132,8 +132,8 @@ export const legalIntake: Solution = {
 
   proof: {
     eyebrow: "// AR&CO LAW ASSOCIATES",
-    heading: { lead: ["TWO HOURS OF PAPERWORK,"], tail: "NOW UNDER THREE MINUTES.", tailAccent: true },
-    body: "AR&CO is a litigation firm. It argues constitutional cases, handles international arbitration and lists accident claims among its work. Its clients now complete their own sign-up, and 10 to 15 staff work in a system we built in six weeks.",
+    heading: { lead: ["DAYS OF PAPERWORK,"], tail: "NOW MINUTES.", tailAccent: true },
+    body: "AR&CO is a litigation firm. It argues constitutional cases, handles international arbitration and lists accident claims among its work. Its clients are large companies. They now complete their own sign-up, and 10 to 15 staff work in a system we built in six weeks.",
     cta: { label: "READ THE CASE STUDY", href: "/case-study/law-firm-operations-automation" },
   },
 
@@ -216,7 +216,7 @@ export const legalIntake: Solution = {
       },
       {
         q: "Have you built this for a law firm before?",
-        a: "Yes. AR&CO Law Associates works in a system we built in six weeks. It is a litigation firm whose work includes accident claims, constitutional cases and international arbitration. Signing up a new client took about two hours of paperwork. The client now does it in under three minutes. The injury-specific parts, such as chasing records, are built for your firm.",
+        a: "Yes. AR&CO Law Associates works in a system we built in six weeks. It is a litigation firm whose work includes accident claims, constitutional cases and international arbitration. Its clients are large companies, and signing one up took days of paperwork. The client now does it in minutes. The injury-specific parts, such as chasing records, are built for your firm.",
       },
       {
         q: "Does it work with our case management software?",
@@ -243,7 +243,7 @@ export const legalIntake: Solution = {
 
   cta: {
     heading: { lead: ["HOW MANY INQUIRIES", "LAST MONTH?"], tail: "HOW MANY SIGNED?", tailAccent: true },
-    body: "Bring those two numbers to the call. We work out where the rest went and which stage to fix first.",
+    body: "Bring those two numbers to a 15-minute call. We work out where the rest went and which stage to fix first.",
     label: "BOOK A CALL",
   },
 };
