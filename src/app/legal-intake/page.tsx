@@ -31,25 +31,25 @@ const jsonLd = {
     {
       "@type": "Service",
       "@id": `${PAGE_URL}#service`,
-      name: "Law Firm AI Infrastructure & Operations Automation",
-      serviceType: "Legal AI receptionists, custom legal CRMs, case management sync, and governed intake",
+      name: "AI operations for personal injury law firms",
+      serviceType: "AI intake and operations, built and run on a monthly retainer",
       url: PAGE_URL,
-      description:
-        "Full-firm AI infrastructure for modern law firms. 24/7 AI receptionists, custom legal CRMs, seamless case management integrations, conflict-ready prep, deterministic routing, and approval-gated engagement.",
+      description: legalIntake.meta.description,
       provider: { "@type": "Organization", name: "kodoAI", url: SITE_URL, email: "soban@kodoai.xyz" },
-      areaServed: [
-        { "@type": "Country", name: "United States" },
-        { "@type": "Country", name: "Canada" },
-      ],
-      audience: { "@type": "Audience", audienceType: "Law firms and legal practices" },
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Law firm AI infrastructure capabilities",
-        itemListElement: legalIntake.capabilities.map((c) => ({
-          "@type": "Offer",
-          itemOffered: { "@type": "Service", name: c.title },
-        })),
-      },
+      areaServed: { "@type": "Country", name: "United States" },
+      audience: { "@type": "Audience", audienceType: "Personal injury law firms with 5 to 25 attorneys" },
+      offers: (legalIntake.pricing?.plans ?? []).map((plan) => ({
+        "@type": "Offer",
+        name: plan.name,
+        description: plan.description,
+        url: `${PAGE_URL}#retainers`,
+        priceSpecification: {
+          "@type": "UnitPriceSpecification",
+          [plan.startingPrice ? "minPrice" : "price"]: plan.amount,
+          priceCurrency: "USD",
+          unitText: "MONTH",
+        },
+      })),
     },
     {
       "@type": "FAQPage",
@@ -64,7 +64,7 @@ const jsonLd = {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
-        { "@type": "ListItem", position: 2, name: "Legal Infrastructure", item: PAGE_URL },
+        { "@type": "ListItem", position: 2, name: "Personal injury firms", item: PAGE_URL },
       ],
     },
   ],
