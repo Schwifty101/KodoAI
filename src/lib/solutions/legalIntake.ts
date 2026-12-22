@@ -132,8 +132,8 @@ export const legalIntake: Solution = {
 
   proof: {
     eyebrow: "// AR&CO LAW ASSOCIATES",
-    heading: { lead: ["DAYS OF PAPERWORK,"], tail: "NOW MINUTES.", tailAccent: true },
-    body: "AR&CO is a litigation firm. It argues constitutional cases, handles international arbitration and lists accident claims among its work. Its clients are large companies. They now complete their own sign-up, and 10 to 15 staff work in a system we built in six weeks.",
+    heading: { lead: ["UP TO TWO WEEKS OF PAPERWORK,"], tail: "NOW 20 MINUTES.", tailAccent: true },
+    body: "AR&CO is a litigation firm. It argues constitutional cases, handles international arbitration and lists accident claims among its work. Its clients are large companies. Signing one up took 1 to 2 weeks. With their documents ready, they now do it themselves in 15 to 20 minutes, and 10 to 15 staff work in a system we built in six weeks.",
     cta: { label: "READ THE CASE STUDY", href: "/case-study/law-firm-operations-automation" },
   },
 
@@ -216,7 +216,7 @@ export const legalIntake: Solution = {
       },
       {
         q: "Have you built this for a law firm before?",
-        a: "Yes. AR&CO Law Associates works in a system we built in six weeks. It is a litigation firm whose work includes accident claims, constitutional cases and international arbitration. Its clients are large companies, and signing one up took days of paperwork. The client now does it in minutes. The injury-specific parts, such as chasing records, are built for your firm.",
+        a: "Yes. AR&CO Law Associates works in a system we built in six weeks. It is a litigation firm whose work includes accident claims, constitutional cases and international arbitration. Its clients are large companies, and signing one up took 1 to 2 weeks. With their documents ready, they now do it in 15 to 20 minutes. The injury-specific parts, such as chasing records, are built for your firm.",
       },
       {
         q: "Does it work with our case management software?",
