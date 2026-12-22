@@ -140,8 +140,21 @@ export default function Footer() {
             <BookCallButton>{footer.ctaLabel}</BookCallButton>
           </div>
 
-          {/* SOCIALS */}
+          {/* CASE STUDIES + SOCIALS */}
           <div className="footer-block">
+            <p className="eyebrow mb-6">{footer.workHeading}</p>
+            <ul className="mb-10 flex flex-col gap-3">
+              {footer.work.map((w) => (
+                <li key={w.href}>
+                  <a
+                    href={w.href}
+                    className="font-mono text-sm uppercase tracking-widest text-ink-2 transition-colors hover:text-accent"
+                  >
+                    {w.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
             <p className="eyebrow mb-6">{footer.socialsHeading}</p>
             <ul className="flex flex-col gap-3">
               {socials.map((s) => (
