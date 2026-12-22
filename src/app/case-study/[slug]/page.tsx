@@ -22,10 +22,11 @@ export async function generateMetadata({
   const { slug } = await params;
   const cs = getCaseStudy(slug);
   if (!cs) return {};
-  const title = `${cs.title} ${cs.titleSub} — kodoAI case study`;
+  const title = `${cs.title} ${cs.titleSub} | KodoAI case study`;
   return {
     title,
     description: cs.lead,
+    alternates: { canonical: `/case-study/${slug}` },
     openGraph: { title, description: cs.lead, type: "article" },
   };
 }
