@@ -105,27 +105,27 @@ export const legalIntake: Solution = {
   orchestration: {
     eyebrow: "// STATUS, DECEMBER 2026",
     heading: { lead: ["WHAT ALREADY RUNS"], tail: "AT A LAW FIRM.", tailAccent: false },
-    columns: { stage: "Stage", whatHappens: "In use at AR&CO today", controlPoint: "Built for your firm" },
+    columns: { stage: "Stage", whatHappens: "In use at AR&CO today", controlPoint: "What we would build for you" },
     rows: [
       {
         stage: "Sign",
-        whatHappens: "Self-serve client intake, conflict pre-screening, case numbers, booking and secure documents",
-        controlPoint: "Follow-up on unsigned retainers, e-signature and calls",
+        whatHappens: "Client intake, conflict pre-screening, booking and rebooking, follow-up on unsigned retainers and payments",
+        controlPoint: "Your screening questions, e-signature and calls",
       },
       {
         stage: "Prepare",
-        whatHappens: "Document exchange, case timelines and WhatsApp updates",
+        whatHappens: "Documents, case timelines and WhatsApp scheduling",
         controlPoint: "Requests for medical records and bills",
       },
       {
         stage: "Settle",
-        whatHappens: "Client invoices and payments",
+        whatHappens: "Not in use there",
         controlPoint: "Demand drafts, settlement figures and lien tracking",
       },
       {
         stage: "Command",
         whatHappens: "Reports and a full activity log",
-        controlPoint: "Signed cases by lead source",
+        controlPoint: "Cost per signed case and net fee, by source",
       },
     ],
   },
@@ -140,7 +140,7 @@ export const legalIntake: Solution = {
   pricing: {
     eyebrow: "// THE RETAINERS",
     heading: { lead: ["WHAT YOU PAY,"], tail: "AND WHAT YOU KEEP.", tailAccent: false },
-    intro: "Three-month minimum, then month to month. No setup fee. We take on six new firms each quarter.",
+    intro: "Three-month minimum, then month to month. No setup fee. We take on at most four new firms each quarter.",
     plans: [
       {
         name: "Foundation",
@@ -167,9 +167,9 @@ export const legalIntake: Solution = {
     ],
     terms: [
       {
-        title: "If we miss, you stop paying",
+        title: "If the first stage misses, you stop paying",
         description:
-          "We agree a date and a set of tests for your first stage in writing. If it misses either one, billing stops until it passes.",
+          "We agree a date and a set of tests for your first stage in writing. If it misses either one, billing stops until it passes. If it still has not passed 30 days later, you can leave at once and we help you hand everything over.",
       },
       {
         title: "It belongs to you",
