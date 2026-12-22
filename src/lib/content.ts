@@ -254,8 +254,8 @@ export const finalCta = {
 
 // Cal.com booking (element-click popup). The CTA opens this event in a modal.
 export const booking = {
-  namespace: "30min",
-  calLink: "soban-ahmad/30min",
+  namespace: "discovery",
+  calLink: "soban-kodoai/discovery",
 };
 
 // -- 07 Footer -----------------------------------------------------------------
