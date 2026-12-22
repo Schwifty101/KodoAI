@@ -65,7 +65,7 @@ export type CaseStudy = {
 };
 
 export const CTA_BODY =
-  "We scope everything in detail before payment is taken. You work directly with a senior engineer, not a project manager relaying messages to an offshore team.";
+  "We scope everything in detail before payment is taken. You deal with Soban directly throughout, and he signs off all work.";
 
 export const caseStudies: CaseStudy[] = [
   // ── AI Voice Receptionist ───────────────────────────────────────────────────

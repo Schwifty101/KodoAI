@@ -105,42 +105,42 @@ export const legalIntake: Solution = {
   orchestration: {
     eyebrow: "// STATUS, DECEMBER 2026",
     heading: { lead: ["WHAT ALREADY RUNS"], tail: "AT A LAW FIRM.", tailAccent: false },
-    columns: { stage: "Stage", whatHappens: "In use at AR&CO today", controlPoint: "Built for your firm" },
+    columns: { stage: "Stage", whatHappens: "In use at AR&CO today", controlPoint: "What we would build for you" },
     rows: [
       {
         stage: "Sign",
-        whatHappens: "Self-serve client intake, conflict pre-screening, case numbers, booking and secure documents",
-        controlPoint: "Follow-up on unsigned retainers, e-signature and calls",
+        whatHappens: "Client intake, conflict pre-screening, booking and rebooking, follow-up on unsigned retainers and payments",
+        controlPoint: "Your screening questions, e-signature and calls",
       },
       {
         stage: "Prepare",
-        whatHappens: "Document exchange, case timelines and WhatsApp updates",
+        whatHappens: "Documents, case timelines and WhatsApp scheduling",
         controlPoint: "Requests for medical records and bills",
       },
       {
         stage: "Settle",
-        whatHappens: "Client invoices and payments",
+        whatHappens: "Not in use there",
         controlPoint: "Demand drafts, settlement figures and lien tracking",
       },
       {
         stage: "Command",
         whatHappens: "Reports and a full activity log",
-        controlPoint: "Signed cases by lead source",
+        controlPoint: "Cost per signed case and net fee, by source",
       },
     ],
   },
 
   proof: {
     eyebrow: "// AR&CO LAW ASSOCIATES",
-    heading: { lead: ["DAYS OF PAPERWORK,"], tail: "NOW MINUTES.", tailAccent: true },
-    body: "AR&CO is a litigation firm. It argues constitutional cases, handles international arbitration and lists accident claims among its work. Its clients are large companies. They now complete their own sign-up, and 10 to 15 staff work in a system we built in six weeks.",
+    heading: { lead: ["UP TO TWO WEEKS OF PAPERWORK,"], tail: "NOW 20 MINUTES.", tailAccent: true },
+    body: "AR&CO is a litigation firm. It argues constitutional cases, handles international arbitration and lists accident claims among its work. Its clients are large companies. Signing one up took 1 to 2 weeks. With their documents ready, they now do it themselves in 15 to 20 minutes, and 10 to 15 staff work in a system we built in six weeks.",
     cta: { label: "READ THE CASE STUDY", href: "/case-study/law-firm-operations-automation" },
   },
 
   pricing: {
     eyebrow: "// THE RETAINERS",
     heading: { lead: ["WHAT YOU PAY,"], tail: "AND WHAT YOU KEEP.", tailAccent: false },
-    intro: "Three-month minimum, then month to month. No setup fee. We take on six new firms each quarter.",
+    intro: "Three-month minimum, then month to month. No setup fee. We take on at most four new firms each quarter.",
     plans: [
       {
         name: "Foundation",
@@ -167,9 +167,9 @@ export const legalIntake: Solution = {
     ],
     terms: [
       {
-        title: "If we miss, you stop paying",
+        title: "If the first stage misses, you stop paying",
         description:
-          "We agree a date and a set of tests for your first stage in writing. If it misses either one, billing stops until it passes.",
+          "We agree a date and a set of tests for your first stage in writing. If it misses either one, billing stops until it passes. If it still has not passed 30 days later, you can leave at once and we help you hand everything over.",
       },
       {
         title: "It belongs to you",
@@ -216,7 +216,7 @@ export const legalIntake: Solution = {
       },
       {
         q: "Have you built this for a law firm before?",
-        a: "Yes. AR&CO Law Associates works in a system we built in six weeks. It is a litigation firm whose work includes accident claims, constitutional cases and international arbitration. Its clients are large companies, and signing one up took days of paperwork. The client now does it in minutes. The injury-specific parts, such as chasing records, are built for your firm.",
+        a: "Yes. AR&CO Law Associates works in a system we built in six weeks. It is a litigation firm whose work includes accident claims, constitutional cases and international arbitration. Its clients are large companies, and signing one up took 1 to 2 weeks. With their documents ready, they now do it in 15 to 20 minutes. The injury-specific parts, such as chasing records, are built for your firm.",
       },
       {
         q: "Does it work with our case management software?",
