@@ -1,8 +1,9 @@
 // -----------------------------------------------------------------------------
-// LEGAL AI INFRASTRUCTURE (/legal-intake)
-// Full-firm AI operational layer for modern law firms across practice areas:
-// 24/7 AI receptionists, custom legal CRMs, practice management integrations,
-// conflict-ready preparation, deterministic routing, and human-gated approvals.
+// PERSONAL INJURY FIRMS (/legal-intake)
+// The offer for injury firms with 5 to 25 attorneys: four stages, bought one at
+// a time on a monthly retainer. Prices and terms must match
+// https://sobanahmad.dev/law-firms, so change both together.
+// Only list something under "in use" if a client uses it today.
 // Shape and rendering: src/lib/solutions/types.ts.
 // -----------------------------------------------------------------------------
 
@@ -10,342 +11,239 @@ import type { Solution } from "@/lib/solutions/types";
 
 export const legalIntake: Solution = {
   slug: "legal-intake",
+  updated: "2026-12-22",
   navLabel: "LEGAL",
   meta: {
-    title: "Legal AI Infrastructure, Receptionists & Operations for Law Firms | KodoAI",
+    title: "AI Intake & Operations for Personal Injury Firms | KodoAI",
     description:
-      "Full-firm AI infrastructure for modern law firms: 24/7 AI receptionists, custom legal CRMs, practice management integrations, conflict-ready prep and governed workflows across the US and Canada.",
+      "KodoAI builds and runs AI operations for personal injury firms with 5 to 25 attorneys, from first contact to signed retainer. From $2,500 a month.",
   },
 
   teaser: {
-    eyebrow: "// LEGAL AI INFRASTRUCTURE",
-    title: "LAW FIRM AI INFRASTRUCTURE",
-    body: "From 24/7 voice AI receptionists and custom legal CRMs to deep integrations with your existing practice management systems and governed intake workflows. We build the full AI operational layer for modern law firms, so agents handle repetitive execution while attorneys keep complete control.",
-    capabilities: [
-      "24/7 AI RECEPTION & INTAKE",
-      "CUSTOM LEGAL CRMS & PIPELINES",
-      "CASE MANAGEMENT SYNC",
-      "CONFLICT-READY PREPARATION",
-    ],
-    cta: "SEE HOW THE INFRASTRUCTURE WORKS",
+    eyebrow: "// PERSONAL INJURY FIRMS",
+    title: "FROM FIRST CONTACT TO SIGNED RETAINER",
+    body: "For injury firms with 5 to 25 attorneys and 75 or more inquiries a month. We build and run the system that takes each inquiry to a signed retainer, then the stages after that. From $2,500 a month.",
+    capabilities: ["SIGN", "PREPARE", "SETTLE", "COMMAND"],
+    cta: "SEE THE STAGES AND PRICES",
   },
 
   hero: {
-    eyebrow: "// LAW FIRM AI INFRASTRUCTURE & ORCHESTRATION",
-    title: "END-TO-END AI INFRASTRUCTURE",
-    titleSub: "FOR MODERN LAW FIRMS",
-    ambient: "LEGAL",
-    lead: "Capture every inquiry instantly, eliminate operational drag, and connect your entire tech stack. KodoAI builds custom AI infrastructure for law firms across the US and Canada: 24/7 voice AI receptionists, custom legal CRMs, bidirectional integrations with your existing practice management platforms, and governed intake with conflict-ready preparation.",
-    primaryCta: "BOOK A FIRM AUDIT",
-    secondaryCta: "SEE THE INFRASTRUCTURE",
+    eyebrow: "// PERSONAL INJURY FIRMS, 5 TO 25 ATTORNEYS",
+    title: "RUN LIKE AN ENTERPRISE INJURY FIRM",
+    titleSub: "BEFORE YOU ARE ONE",
+    ambient: "INJURY",
+    lead: "Your firm gets 75 or more inquiries a month, and when nobody calls one of them back, you are the only person who would notice. KodoAI builds and runs the system that takes each one from first contact to a signed retainer, then the stages after that.",
+    primaryCta: "BOOK A CALL",
+    secondaryCta: "SEE THE PRICES",
+    secondaryHref: "#retainers",
   },
 
-  capabilitiesEyebrow: "// WHAT THE INFRASTRUCTURE POWERS FOR YOU",
-  capabilitiesHeading: {
-    lead: ["SIX CORE CAPABILITIES."],
-    tail: "ONE CONNECTED SYSTEM.",
-    tailAccent: false,
+  scenes: {
+    eyebrow: "// YOU WILL KNOW IF THIS IS YOUR FIRM",
+    heading: { lead: ["THEY HAD ALREADY"], tail: "PICKED YOU.", tailAccent: false },
+    items: [
+      {
+        title: "Monday morning",
+        description:
+          "Somebody was hurt on Saturday and filled in your form. Your team calls back on Monday. They signed with another firm on Sunday night.",
+      },
+      {
+        title: "The retainer that went out Thursday",
+        description:
+          "It is still unsigned. Your intake person thinks the case manager is chasing it. The case manager thinks intake is.",
+      },
+      {
+        title: "Your best paralegal is on the phones",
+        description:
+          "Your intake person just quit. So the person you pay to move cases is asking strangers for the date of their accident.",
+      },
+      {
+        title: "The bigger ad budget",
+        description:
+          "You approved it in the spring. The phone rings more. The number of signed cases has barely moved, and the agency says the leads are fine.",
+      },
+      {
+        title: "The question nobody can answer",
+        description:
+          "You ask how many cases you wanted and lost last month. Somebody opens a spreadsheet that was last right in March.",
+      },
+      {
+        title: "Your week off",
+        description: "You spend it answering texts, because you are the only one who knows where everything is.",
+      },
+    ],
   },
+
+  capabilitiesEyebrow: "// THE ROAD TO ENTERPRISE",
+  capabilitiesHeading: { lead: ["FOUR STAGES."], tail: "ONE AT A TIME.", tailAccent: false },
   capabilities: [
     {
       num: "01",
-      title: "24/7 AI Voice & Multi-Channel Reception",
+      title: "Sign",
       description:
-        "Every call answered live on the first ring, after hours, and on weekends, plus SMS and web chat. Voice AI captures natural-language client narrative, answers firm-level questions, and opens structured records instantly.",
+        "Calls, forms and referrals land in one list. Each person is screened with your questions, followed up and brought to a signed retainer.",
     },
     {
       num: "02",
-      title: "Custom Legal CRMs & Unified Inquiries",
+      title: "Prepare",
       description:
-        "Consolidate phone calls, web forms, portal inquiries and referral notes into one central pipeline. Track matter stages, client interactions, and marketing attribution with zero duplicate records.",
+        "Records and bills are requested, chased and filed. Clients hear where their case stands without calling you.",
     },
     {
       num: "03",
-      title: "Practice Management & Case System Sync",
+      title: "Settle",
       description:
-        "Deep bidirectional integrations with your existing legal CRM, document repositories, and leading case management platforms. Keep matter files, client communications, and calendar events continuously in sync.",
+        "The demand is drafted from the file for an attorney to correct and approve. Liens and deadlines are tracked.",
     },
     {
       num: "04",
-      title: "Conflict-Ready Preparation",
-      description:
-        "Normalize adverse parties, corporate entities, insurers, witnesses and aliases. The system searches authorized historical records and presents potential matches with their source context directly to the reviewing attorney.",
-    },
-    {
-      num: "05",
-      title: "Deterministic Routing & Matter Fit",
-      description:
-        "Apply firm-approved criteria for practice area, venue, limitation exposure, language, and attorney capacity. AI extracts the facts; deterministic rules decide the exact review queue.",
-    },
-    {
-      num: "06",
-      title: "Approval-Gated Retainers & Onboarding",
-      description:
-        "Engagement agreements, e-signatures, retainer payments, and case file creation fire only after explicit attorney approval is logged against the file. High-stakes decisions stay strictly human-gated.",
+      title: "Command",
+      description: "You open one screen and see leads, signed cases, stalled files and what each source brought in.",
     },
   ],
 
   orchestration: {
-    eyebrow: "// THE ORCHESTRATION LAYER",
-    heading: {
-      lead: ["EVERY STAGE."],
-      tail: "ONE GOVERNED SYSTEM.",
-      tailAccent: false,
-    },
-    columns: { stage: "Stage", whatHappens: "What happens", controlPoint: "Control point" },
+    eyebrow: "// STATUS, DECEMBER 2026",
+    heading: { lead: ["WHAT ALREADY RUNS"], tail: "AT A LAW FIRM.", tailAccent: false },
+    columns: { stage: "Stage", whatHappens: "In use at AR&CO today", controlPoint: "Built for your firm" },
     rows: [
       {
-        stage: "Omnichannel Reception",
-        whatHappens: "AI answers calls, chats, forms and texts 24/7 across every firm channel",
-        controlPoint: "Safe contact, consent capture, and spam filtering",
+        stage: "Sign",
+        whatHappens: "Self-serve client intake, conflict pre-screening, case numbers, booking and secure documents",
+        controlPoint: "Follow-up on unsigned retainers, e-signature and calls",
       },
       {
-        stage: "Extraction & CRM Record",
-        whatHappens: "Inquiry narrative is parsed into structured matter facts in your legal CRM",
-        controlPoint: "Identity verification and deduplication rules",
+        stage: "Prepare",
+        whatHappens: "Document exchange, case timelines and WhatsApp updates",
+        controlPoint: "Requests for medical records and bills",
       },
       {
-        stage: "Conflict Preparation",
-        whatHappens: "Authorized case records searched for normalized party names and entities",
-        controlPoint: "Candidate matches returned with direct source links",
+        stage: "Settle",
+        whatHappens: "Client invoices and payments",
+        controlPoint: "Demand drafts, settlement figures and lien tracking",
       },
       {
-        stage: "Deterministic Routing",
-        whatHappens: "Firm business logic selects the reviewing attorney, partner, or office",
-        controlPoint: "Practice rules, jurisdiction, and urgency flags",
-      },
-      {
-        stage: "Attorney Review",
-        whatHappens: "Counsel evaluates case merits, fit, and conflict clearance notes",
-        controlPoint: "Human or attorney sign-off, always",
-      },
-      {
-        stage: "Engagement & Case Sync",
-        whatHappens: "Retainer issued, calendar booked, and file synced to case management",
-        controlPoint: "Recorded authorization before any downstream action",
+        stage: "Command",
+        whatHappens: "Reports and a full activity log",
+        controlPoint: "Signed cases by lead source",
       },
     ],
   },
 
-  // Three agent stages converge on one record, then the flow crosses into the
-  // firm's own core system.
-  flow: {
-    eyebrow: "// FULL FIRM AI PERIMETER & CORE INTEGRATION",
-    heading: {
-      lead: ["THREE TIERS."],
-      tail: "ONE UNIFIED ARCHITECTURE.",
-      tailAccent: false,
-    },
-    intro:
-      "From front-desk AI voice agents to custom pipelines and deep bidirectional case management integrations, our architecture connects every step of your firm's operations under strict attorney oversight.",
-    caption:
-      "Law firm AI infrastructure: 24/7 reception and intake perimeter, extraction and CRM sync layer, and governed handoff into your core case management system.",
-    source: {
-      label: "// INBOUND DEMAND",
-      items: ["Phone calls", "Web forms", "Site chat", "SMS / Messaging", "Referral networks"],
-    },
-    stages: [
+  proof: {
+    eyebrow: "// AR&CO LAW ASSOCIATES",
+    heading: { lead: ["TWO HOURS OF PAPERWORK,"], tail: "NOW UNDER THREE MINUTES.", tailAccent: true },
+    body: "AR&CO is a litigation firm. It argues constitutional cases, handles international arbitration and lists accident claims among its work. Its clients now complete their own sign-up, and 10 to 15 staff work in a system we built in six weeks.",
+    cta: { label: "READ THE CASE STUDY", href: "/case-study/law-firm-operations-automation" },
+  },
+
+  pricing: {
+    eyebrow: "// THE RETAINERS",
+    heading: { lead: ["WHAT YOU PAY,"], tail: "AND WHAT YOU KEEP.", tailAccent: false },
+    intro: "Three-month minimum, then month to month. No setup fee. We take on six new firms each quarter.",
+    plans: [
       {
-        num: "01",
-        title: "24/7 AI Reception",
-        caption: "// THE FRONT DOOR",
-        nodes: [
-          {
-            title: "Voice AI receptionist",
-            detail:
-              "Answers inbound calls live around the clock, captures narrative in the caller's own words, qualifies key details, and creates the file on the spot.",
-          },
-          {
-            title: "SMS conversation agent",
-            detail:
-              "Two-way texting for clients who prefer mobile messaging, plus automated follow-ups on incomplete intake questionnaires.",
-          },
-          {
-            title: "Web chat agent",
-            detail:
-              "Engages prospective clients directly on your firm's website and landing pages, converting anonymous traffic into qualified leads.",
-          },
-          {
-            title: "Missed-call recovery",
-            detail:
-              "Detects unanswered calls instantly and triggers an immediate text or callback before the caller dials a competing firm.",
-          },
-        ],
+        name: "Foundation",
+        price: "$2,500 a month",
+        amount: 2500,
+        audience: "Fixing intake first",
+        description: "The Sign stage, built, run and improved.",
       },
       {
-        num: "02",
-        title: "Fact Extraction & Custom CRM",
-        caption: "// CONVERSATION INTO STRUCTURED DATA",
-        nodes: [
-          {
-            title: "Transcription & extraction",
-            detail:
-              "Converts call recordings, voicemails, and chat transcripts into structured legal facts: incident dates, parties, claims, and timeline summaries.",
-          },
-          {
-            title: "Custom CRM & deduplication",
-            detail:
-              "Matches inquiries across all channels into a single unified record, maintaining complete interaction history and ad campaign attribution.",
-          },
-        ],
+        name: "Growth",
+        price: "$4,500 a month",
+        amount: 4500,
+        audience: "Growing the caseload",
+        description: "The Sign stage, then a new stage each quarter and the owner's dashboard.",
       },
       {
-        num: "03",
-        title: "Conflict Prep & Integration Layer",
-        caption: "// BRIDGING PERIMETER AND CORE SYSTEMS",
-        nodes: [
-          {
-            title: "Conflict search preparation",
-            detail:
-              "Searches authorized firm databases for normalized party names and corporate aliases, preparing clean comparison dossiers for review.",
-          },
-          {
-            title: "Practice management sync",
-            detail:
-              "Bidirectional data exchange with your existing case management software, document storage, and practice management tools.",
-          },
-        ],
+        name: "Enterprise",
+        price: "From $8,000 a month",
+        amount: 8000,
+        startingPrice: true,
+        audience: "Several offices or teams",
+        description: "All four stages, scoped across every office.",
       },
     ],
-    loop: {
-      label: "RE-ENGAGEMENT LOOP",
-      detail:
-        "Automated client nurture and document chasing: prospective clients who pause mid-intake or need to provide retainer documents receive polite, scheduled follow-ups until completed or closed.",
-    },
-    record: {
-      eyebrow: "// CONVERGENCE",
-      title: "One Unified Matter & Client Record",
-      detail:
-        "Marketing source, contact consent, consultation notes, structured facts, conflict search logs, and retainer status in one central record, synchronized across all firm systems.",
-    },
-    core: {
-      eyebrow: "// PAST THE PERIMETER: PRACTICE MANAGEMENT & ATTORNEY DECISION",
-      steps: ["Conflict sign-off", "Attorney evaluation", "Automated retainer & case open"],
-      detail:
-        "From here your firm's rules and approvals govern every step. The AI infrastructure prepares the matter and synchronizes data. Attorneys retain 100% control of legal judgment and client acceptance.",
-    },
+    terms: [
+      {
+        title: "If we miss, you stop paying",
+        description:
+          "We agree a date and a set of tests for your first stage in writing. If it misses either one, billing stops until it passes.",
+      },
+      {
+        title: "It belongs to you",
+        description:
+          "The code, the data and the accounts are in your firm's name from day one. If you cancel, you keep all of it.",
+      },
+    ],
+    note: "US dollars. Third-party software and AI usage are billed to your own accounts.",
   },
 
   fit: {
-    eyebrow: "// BUILT FOR AMBITIOUS LAW FIRMS ACROSS PRACTICE AREAS",
+    eyebrow: "// IS THIS YOUR FIRM?",
     intro:
-      "Our AI infrastructure is engineered for law firms that handle meaningful client volume, want reliable 24/7 reception coverage, maintain custom intake criteria, and require their practice management systems to stay perfectly in sync.",
+      "Count inquiries, not people. A firm with six attorneys and 120 inquiries a month has this problem. A firm with thirty attorneys and 40 inquiries a month probably does not.",
     industries: [
       {
-        title: "Litigation & Trial Practices",
-        description:
-          "Handle heavy inbound call volume 24/7, capture complex incident and liability facts accurately, preserve ad attribution, and prep adverse party conflict searches automatically before counsel reviews the file.",
+        title: "You have the volume",
+        description: "75 or more people contact your firm each month, and you already pay for the ads or referrals that bring them.",
       },
       {
-        title: "Corporate, Commercial & Real Estate",
+        title: "You have tried to fix it",
         description:
-          "Streamline intake questionnaires, verify business entity names against existing client databases, route by partner specialization, and sync retainers directly into billing and document repositories.",
+          "Another intake hire covered one shift. The software needed somebody to run it. The answering service put the follow-up back on your desk.",
       },
       {
-        title: "Family, Employment & General Practice",
+        title: "Your attorneys keep the decisions",
         description:
-          "Capture sensitive inquiries with natural AI voice agents, manage multi-office routing, eliminate duplicate records, and keep consultations booked without endless back-and-forth phone tag.",
+          "They decide on conflicts, on which cases to take and on every engagement. The system gathers, checks, reminds and records.",
       },
     ],
     notRightFit:
-      "Engineered for solo practitioners and multi-attorney firms seeking scalable operational infrastructure. Less suited for practices with minimal inquiry volume or firms with no desire to modernize manual administrative workflows.",
-  },
-
-  // Operating scenarios, not client quotes. `quoted: false` drops the quotation
-  // marks in TestimonialStrip; `name` carries the failure mode, so `initials()`
-  // still renders two characters.
-  testimonials: {
-    eyebrow: "// FIVE PLACES FIRM OPERATIONS BREAK DOWN",
-    heading: {
-      lead: ["WHERE LAW FIRMS"],
-      tail: "LEAK VALUABLE MATTERS.",
-      tailAccent: false,
-    },
-    quoted: false,
-    label: "Common law firm operational failure points",
-    items: [
-      {
-        quote:
-          "A high-value prospective client calls at 19:15 on a Friday. Voicemail takes it, nobody listens until Monday morning, and by then they have hired another firm. Voice AI answers live, gathers the essential facts, and logs the inquiry in the CRM so the team can review it immediately.",
-        name: "AFTER-HOURS LOSS",
-        role: "Evening and weekend inbound calls",
-        location: "general practice",
-      },
-      {
-        quote:
-          "Attorneys and intake staff spend hours re-typing inquiry details from web forms and phone notes into case management software. Our bidirectional integration syncs the unified client record directly into your case management platform the moment the file is approved.",
-        name: "DISCONNECTED SYSTEMS",
-        role: "Double entry between CRM and case management",
-        location: "multi-system firms",
-      },
-      {
-        quote:
-          "A potential conflict arises on an adverse party or corporate subsidiary. The system normalizes the entity, checks authorized internal records, highlights potential matches with source references, and pauses until designated counsel signs off.",
-        name: "CONFLICT UNCERTAINTY",
-        role: "Preliminary conflict preparation",
-        location: "attorney-gated",
-      },
-      {
-        quote:
-          "The same client calls the main line, fills in a contact form that evening, and texts two days later. Staff open three separate files and two coordinators call the same person. Multi-channel deduplication merges every touchpoint into one clean record.",
-        name: "DUPLICATE RECORDS",
-        role: "One prospect across three channels",
-        location: "omnichannel inbound",
-      },
-      {
-        quote:
-          "Firm routing and qualification criteria live only in senior partners' heads. We translate those exact rules into deterministic logic, ensuring matters route to the right attorney, office, or referral partner every single time.",
-        name: "UNWRITTEN RULES",
-        role: "Partner-specific routing rules",
-        location: "governed logic",
-      },
-    ],
+      "If you get fewer than 40 inquiries a month, or one good intake hire would solve it, we will tell you so on the call.",
   },
 
   faq: {
     eyebrow: "// FAQ",
-    intro: "What managing partners ask before building law firm AI infrastructure.",
+    intro: "What injury firm owners ask before they start.",
     headingTop: "Questions,",
     headingBottom: "Answered",
     items: [
       {
-        q: "What components are included in your law firm AI infrastructure?",
-        a: "We engineer an end-to-end operational stack tailored to your firm: 24/7 AI voice receptionists for inbound calls, SMS and web chat agents, custom legal CRMs and inquiry pipelines, automated conflict check preparation, deterministic routing, and deep bidirectional integrations with your existing practice management software.",
+        q: "What does AI automation for a personal injury firm cost?",
+        a: "Our retainers are $2,500 a month for intake, $4,500 a month to add a new stage each quarter, and from $8,000 a month for several offices. There is a three-month minimum and no setup fee. Third-party software and AI usage are billed to your own accounts.",
       },
       {
-        q: "Does your system integrate with our existing legal practice management software and CRM?",
-        a: "Yes. We connect directly with what your firm already relies on, including leading legal case management platforms, practice management suites, legal CRMs (such as Clio, Lawmatics, Lead Docket), VoIP phone systems, calendars, and document management systems. We eliminate duplicate data entry by keeping records synchronized across your entire stack.",
+        q: "Have you built this for a law firm before?",
+        a: "Yes. AR&CO Law Associates works in a system we built in six weeks. It is a litigation firm whose work includes accident claims, constitutional cases and international arbitration. Signing up a new client took about two hours of paperwork. The client now does it in under three minutes. The injury-specific parts, such as chasing records, are built for your firm.",
       },
       {
-        q: "Can the AI receptionist handle complex legal conversations and practice-specific questions?",
-        a: "Yes. The voice agent is trained on your firm's specific practice areas, FAQs, office locations, and intake criteria. It speaks naturally, asks the right follow-up questions to extract critical fact patterns, and knows when to transfer urgent calls or schedule consultations.",
+        q: "Does it work with our case management software?",
+        a: "The connection is built for your firm, whether you run Clio, Filevine, CASEpeer or something else. We check what your software lets another system read and write before you commit, and you get the answer in writing.",
       },
       {
-        q: "Does the system make legal decisions or approve conflicts autonomously?",
-        a: "No. The system gathers facts, normalizes entities, and prepares conflict search dossiers with direct references to historical records. All legal evaluations, conflict determinations, and client acceptance decisions remain 100% in the hands of authorized attorneys. High-impact steps fire only after human sign-off is recorded.",
+        q: "Can it answer the phone?",
+        a: "Yes, that can be built into the Sign stage. Callers are told they are not speaking to a human, and anything the system cannot answer goes to a person at your firm.",
       },
       {
-        q: "How do you protect client confidentiality and data security?",
-        a: "We treat legal confidentiality as paramount. We map every data flow, enforce least-privilege role-based access, utilize enterprise-grade encryption in transit and at rest, and can host within dedicated US or Canadian regions. We do not use your confidential client data to train public AI models.",
+        q: "Does AI decide which cases we take?",
+        a: "No. It asks your questions, checks your records for a possible conflict and puts the file in front of an attorney. The attorney decides on conflicts, on the case and on the engagement.",
       },
       {
-        q: "Could we just build this using standard automation tools like Zapier or Make?",
-        a: "Basic automation tools work for simple one-way triggers, but quickly break down when handling complex legal workflows: multi-channel deduplication, fuzzy entity matching for conflict searches, reliable bidirectional data sync with case management platforms, and robust audit trails that your firm can stand behind.",
+        q: "How do you handle client data and state bar rules?",
+        a: "The data and the accounts stay in your firm's name. Before anything is built, we agree with you who can open what, where the data is kept and what your state bar's rules on client data, advertising and AI require. Automated texts and calls go only to people who agreed to them.",
       },
       {
-        q: "Our firm's intake rules and attorney specialties change over time. How is that managed?",
-        a: "All operational and routing rules are modular, documented, version-controlled, and testable. Updating practice criteria, adding new attorneys, or adjusting office routing is straightforward and does not disrupt live operations.",
-      },
-      {
-        q: "How does an engagement start, and what is the process?",
-        a: "We begin with a paid operational diagnostic: mapping your firm's current inbound channels, software stack, routing exceptions, and bottleneck areas. We then build and validate your custom AI infrastructure in shadow mode before deploying to live production.",
+        q: "What happens if we leave?",
+        a: "You keep the code, the data, the accounts and written instructions for running the system. Another developer can take it over.",
       },
     ],
   },
 
   cta: {
-    heading: { lead: ["MODERNIZE YOUR FIRM'S"], tail: "AI INFRASTRUCTURE.", tailAccent: true },
-    body: "Every engagement begins with an operational audit and a controlled test before anything touches live client communications. You work directly with senior engineers who understand legal workflows, practice management architectures, and human-in-the-loop governance.",
-    label: "BOOK A FIRM AUDIT",
+    heading: { lead: ["HOW MANY INQUIRIES", "LAST MONTH?"], tail: "HOW MANY SIGNED?", tailAccent: true },
+    body: "Bring those two numbers to the call. We work out where the rest went and which stage to fix first.",
+    label: "BOOK A CALL",
   },
 };

@@ -22,6 +22,14 @@ export type SolutionRow = { stage: string; whatHappens: string; controlPoint: st
 export type SolutionIndustry = { title: string; description: string };
 export type FlowNode = { title: string; detail: string };
 export type FlowStage = { num: string; title: string; caption: string; nodes: FlowNode[] };
+export type SolutionPlan = {
+  name: string;
+  price: string;
+  amount: number; // US dollars a month, for structured data
+  startingPrice?: boolean; // true when `price` reads "From ..."
+  audience: string;
+  description: string;
+};
 export type SolutionTestimonial = { quote: string; name: string; role: string; location: string };
 
 /**
@@ -42,6 +50,7 @@ export type SolutionFlow = {
 
 export type Solution = {
   slug: string; // route: /<slug>
+  updated?: string; // YYYY-MM-DD, sitemap lastModified
   navLabel: string; // header link on the *other* solution's page
   meta: { title: string; description: string };
 
@@ -63,6 +72,14 @@ export type Solution = {
     lead: string;
     primaryCta: string;
     secondaryCta: string;
+    secondaryHref?: string; // default "#orchestration-layer"
+  };
+
+  /** Optional short scenes the reader should recognise, straight after the hero. */
+  scenes?: {
+    eyebrow: string;
+    heading: CSHeading;
+    items: SolutionIndustry[];
   };
 
   capabilitiesEyebrow: string;
@@ -76,7 +93,25 @@ export type Solution = {
     rows: SolutionRow[];
   };
 
-  flow: SolutionFlow;
+  /** Optional client result, rendered after the orchestration table. */
+  proof?: {
+    eyebrow: string;
+    heading: CSHeading;
+    body: string;
+    cta: { label: string; href: string };
+  };
+
+  /** Optional prices and terms (#retainers). */
+  pricing?: {
+    eyebrow: string;
+    heading: CSHeading;
+    intro: string;
+    plans: SolutionPlan[];
+    terms: SolutionIndustry[];
+    note: string;
+  };
+
+  flow?: SolutionFlow;
 
   fit: {
     eyebrow: string;
@@ -85,7 +120,7 @@ export type Solution = {
     notRightFit: string;
   };
 
-  testimonials: {
+  testimonials?: {
     eyebrow: string;
     heading: CSHeading;
     /** false = render as plain scenario text with no quotation marks. Default true. */
