@@ -276,6 +276,15 @@ export const footer = {
     { label: "SOBANAHMAD.DEV", href: "https://sobanahmad.dev/" },
     { label: "ABDULMOEIZ.COM", href: "https://abdulmoeiz.com" },
   ] as NavLink[],
+  workHeading: "CASE STUDIES",
+  // On every page, so visitors and search engines can reach each case study.
+  work: [
+    { label: "LAW FIRM OPERATIONS", href: "/case-study/law-firm-operations-automation" },
+    { label: "AI VOICE RECEPTIONIST", href: "/case-study/ai-voice-receptionist" },
+    { label: "GOOGLE ADS AGENT", href: "/case-study/ai-google-ads-automation" },
+    { label: "PRE-CALL BRIEF", href: "/case-study/automated-pre-call-brief-generator" },
+    { label: "TRADING AUTOMATION", href: "/case-study/no-code-trading-automation" },
+  ] as NavLink[],
   socialsHeading: "SOCIALS",
   ctaEyebrow: "// START A PROJECT",
   ctaLabel: "DISCUSS YOUR WORKFLOW",
